@@ -1,0 +1,147 @@
+Why testing needed: to prevent financial loss
+In a banking application if app is not tested then transactions may fail
+in a medical equipment s/w if we use it without testing 
+e commerce site we ll loose customer
+
+
+A day in testers life:
+	
+9 am: standup meet to discuss 
+9 30:to know new user stories
+write and update test cases,
+execute testcases any defect found tract those in bug tracking tools
+retest the fixed bugs
+do regression test
+finally update everything and discuss with developers
+ 
+PERFORM REGRESSION TEST EVERYDAY-so can be automated
+
+SDLC & STLC lifecycle
+
+
+SDLC------->SDLC is a structured process followed to plan, design, develop, test, deploy, and maintain software so that it meets user requirements and quality standards.
+
+Requirement Study------Collect shopping app features
+Plan & Design------Create UI & database design
+Code & Implement------Develop login, cart modules
+Testing-------Test payment & performance
+Deployment------Release app for users
+
+
+
+STLC--->udemy course download the excel sheet 
+explain each phase with eg
+
+STLC is a process followed by the testing team to ensure software quality through planned testing activities.
+
+1. Requirement Study
+
+Understand requirements (SRS/BRS)
+Identify what needs to be tested
+Clarify doubts with stakeholders
+Output: Test scenarios
+
+
+2. Test Plan
+
+Define test scope and strategy
+Decide testing types, tools, resources, schedule
+Identify risks
+Output: Test Plan document
+
+
+3. Test Design
+
+Write test cases
+Prepare test data
+Review test cases
+Output: Test cases and test data
+
+
+4. Test Execution
+
+Execute test cases
+Log defects
+Re-test fixed issues
+Perform regression testing
+Output: Defect reports and execution results
+
+
+5. Test Maintenance
+
+Update test cases for requirement changes
+Add/remove test cases as needed
+Output: Updated test cases
+
+
+login credentials testing
+defect lifecyle------>https://www.guru99.com/defect-life-cycle.html
+Types of testing:4 types functional, non functional, automated, manual
+manual: its good for exploratory testing,executed by humans
+automated:we ll write scripts,good for regression testing to automate
+functional: what the system does that we can automate:::::smoke testing,integression tesing,system testing,user acceptance testing
+non functional: system performance:::load,stress,
+
+WHITEBOX,BLACKBOX,GREYBOX---->TESTING APPROACHES
+classification of testing---->3 types
+1.level(stages) of testing: unit(developer), system(tester), acceptance(business analyst)
+2.types of testing
+3.testing techniques
+
+
+
+test design techniques and test techniques are different
+test design techniques--->help to select effective testcases to reduce effort.
+TYPES:
+boundary value analysis with example
+equivalence partitioning "    "
+
+
+In jira how do you raise a defect??
+severity and priority ----->with examples
+AGILE----->entire thing should be learnt
+storypoint,userstories,acceptancy criteria,what testers do in agile
+verification and validation
+all testing types differences
+
+
+what is testplan
+RTM
+how do you test login functionality
+integresiion testing and types
+UAT
+retesting,sanity,smoke,regression types
+exploratory testing
+sprint in agile
+
+
+how do you test a shopping cart with multiple products,coupons,taxes??
+you find a critical bug before 1 day of release what u ll do??
+explain a scenario where a bug has high severity and low priority?
+	-high,high
+	-low,high
+	-low,low
+	-high,low
+
+
+how do you test when requirements are incomplete???
+
+how do you test e-commerce checkout process??
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
